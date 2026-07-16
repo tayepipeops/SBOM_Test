@@ -1,0 +1,9 @@
+# Intentionally minimal: this is a scan target. Real secrets belong in a manager,
+# but the "secrets" in config/ here are deliberate fakes and ARE committed so
+# secret scanning has something to find.
+node_modules/
+__pycache__/
+*.pyc
+sbom.cdx.json
+sbom.spdx.json
+.DS_Store

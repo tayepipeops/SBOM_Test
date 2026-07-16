@@ -1,0 +1,8 @@
+# Pinned to known-vulnerable versions so SCA analysis produces CVE findings.
+# Do not "fix" these versions — that is the point of this scan target.
+Flask==0.12.2
+requests==2.19.1
+PyYAML==5.1
+Jinja2==2.10
+Django==2.0.0
+urllib3==1.24.1

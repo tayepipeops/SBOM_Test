@@ -1,0 +1,18 @@
+{
+  "name": "sbom-test",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Deliberately vulnerable Node service for SBOM + SAST scanner testing",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js"
+  },
+  "dependencies": {
+    "express": "4.16.0",
+    "lodash": "4.17.11",
+    "minimist": "1.2.0",
+    "axios": "0.21.1",
+    "jsonwebtoken": "8.5.1",
+    "marked": "0.3.6"
+  }
+}

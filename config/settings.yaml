@@ -1,0 +1,15 @@
+# Fake, non-functional credentials for secret-scanning tests only.
+# These grant access to nothing. Values are documented examples or clearly-fake.
+aws:
+  # AWS's own documentation example key pair — non-functional by design.
+  access_key_id: AKIAIOSFODNN7EXAMPLE
+  secret_access_key: wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY
+  region: us-east-1
+
+database:
+  # Inline password in a connection string.
+  url: postgres://app_user:P@ssw0rd-fake-123@db.internal.example:5432/appdb
+
+api:
+  generic_token: tok_live_9a8b7c6d5e4f3g2h1i_FAKE_DO_NOT_USE
+  webhook_secret: whsec_1f2e3d4c5b6a7089_FAKE
